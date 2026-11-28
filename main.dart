@@ -1,18 +1,20 @@
-import 'package:flutter/material.dart';
+
+import 'package:material_ui/material_ui.dart';
 import 'home.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const StudySprintApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class StudySprintApp extends StatelessWidget {
+  const StudySprintApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Home(),
+      title: 'StudySprint',
+      home: StudySprintHome(),
     );
   }
 }
